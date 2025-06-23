@@ -13,3 +13,8 @@ All of our applications are using the modern versions of Angular, so feel free t
 Feel free to remove routing or upgrade any of the dependencies if you need to.
 
 Please use the `./sample.csv` file as input into your application.
+
+
+## Installation
+
+Run `npm install`
