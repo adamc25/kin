@@ -18,3 +18,14 @@ Please use the `./sample.csv` file as input into your application.
 ## Installation
 
 Run `npm install`
+
+## Running
+
+Run `npm run start` after having installed the dependencies
+
+## Testing
+
+Run `npm run test` after having installed the dependencies
+
+
+If all is good, you should be able to run the code locally in your browser (it opens at localhost:4200 for me) and all tests should be green!
